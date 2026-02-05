@@ -1,0 +1,17 @@
+[
+    {
+        "nombre": "teclado Mecanico",
+        "precio": 85.52,
+        "cantidad": 12
+    },
+    {
+        "nombre": "mouseo gamer",
+        "precio": 45.0,
+        "cantidad": 20
+    },
+    {
+        "nombre": "mause",
+        "precio": 25.0,
+        "cantidad": 5
+    }
+]
